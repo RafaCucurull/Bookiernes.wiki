@@ -1,3 +1,4 @@
+Els elements a tractar en aquest sprint són els següents:
 1. Arquitectura
 2. Disseny de la BBDD
 3. Estructura de Django
