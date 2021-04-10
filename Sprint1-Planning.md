@@ -1,4 +1,4 @@
-# Sprint1 Planing (23-03-2021)
+# Sprint1 Planning (23-03-2021)
 
 | Assistant  | Role  |  
 |---|---|
@@ -7,7 +7,7 @@
 | Gerard Guerrero |  Scrum Master |  
 
 
-## Spring Planing Overview
+## Spring Planning Overview
 
 *Here you need to include a picture of the Spring Planning in the model Kanban*
 
