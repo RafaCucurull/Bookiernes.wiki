@@ -1,4 +1,4 @@
-##Contingut
+#Contingut
 Els elements a tractar en aquest sprint són els següents:
 1. Arquitectura
 2. Disseny de la BBDD
@@ -7,5 +7,5 @@ Els elements a tractar en aquest sprint són els següents:
 5. Fluxe editor/a
 6. Prototip funcional
 
-##Planificació
-La planificació del primer sprint és [[Sprint 1 Planning]]
+#Planificació
+La planificació del primer sprint és [[Sprint1 Planning]]
