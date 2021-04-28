@@ -14,6 +14,6 @@ Aquí trobaràs informació relacionada amb el projecte en general. Tot i que l'
 - Sprint 1 Review 27-04-2021: [[Sprint 1 Review]]
 
 ## Sprint Retrospectives
-- Sprint 1 Retrospective 28-04.2021: [[ Sprint 1 Retrospective]]
+- Sprint 1 Retrospective 28-04-2021: [[ Sprint 1 Retrospective]]
 
 
