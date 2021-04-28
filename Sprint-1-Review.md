@@ -17,12 +17,12 @@
 
 *Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-![Burn-down](https://i.postimg.cc/8C2mVr45/Burn-down.jpg)**
+![Burn-down](https://i.postimg.cc/8C2mVr45/Burn-down.jpg)
 
-[DESCRIPTION GOES HERE]
+Al no anar marcant les issues com a completades quan tocava, sembla que no s'hagi fet res fins l'últim dia. Pel segon Sprint ho tindrem en compte.
 
 
-## Brun-up (Velocity) Graph
+## Burn-up (Velocity) Graph
 *Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
 [IMAGE GOES HERE]
@@ -35,6 +35,8 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| Client Improvement Action 1 | Task Description  |  
-| Client Improvement Action 2  |  Task Description | 
-| Client Improvement Action 3  |  Task Description | 
+| Arreglar /home | Augmentar la visibilitat del botó "ENTORN DE TREBALL"  |  
+| Moure botons  |  Canviar la localització dels botons més importants (dalt-dreta) | 
+| Millorar formulari de penjar un llibre  |  Redissenyar l'aparença del formulari de penjar un llibre | 
+| Modificar l'estructura d'una notificació  |  Afegir data i referència al llibre de cada notificació | 
+
