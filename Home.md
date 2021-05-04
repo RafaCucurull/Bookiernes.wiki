@@ -9,6 +9,10 @@ Aquí trobaràs informació relacionada amb el projecte en general. Tot i que l'
 - Daily meeting 26-03-2021: [[Daily Meeting: 1]] 
 - Daily meeting 06-04-2021: [[Daily Meeting: 2]] 
 - Daily meeting 13-04-2021: [[Daily Meeting: 3]] 
+- Daily meeting 7-05-2021: [[Daily Meeting: 4]] 
+- Daily meeting 14-05-2021: [[Daily Meeting: 5]] 
+
+
 
 ## Sprint Reviews
 - Sprint 1 Review 27-04-2021: [[Sprint 1 Review]]
