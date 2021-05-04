@@ -25,7 +25,7 @@ Al no anar marcant les issues com a completades quan tocava, sembla que no s'hag
 ## Burn-up (Velocity) Graph
 *Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-![Burn-down](https://ibb.co/tH1ZBwc)
+![Burn-up](https://i.postimg.cc/PqvxxCpP/burnup.jpg)
 
 ## Client Improvements 
 
