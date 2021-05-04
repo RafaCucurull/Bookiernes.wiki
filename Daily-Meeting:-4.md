@@ -20,6 +20,7 @@
 |---|---|---|---|
 | D | Segueix el procés de recerca de diferents implementacions de motors de cerca | _Xavier Trullols_ | 07-05-2021|
 | D | Segueix el procés de debat entre els integrants del grup per escollir la millor opció | _Marc Resa_ | 07-05-2021|
+| T | Recerca d'un conjunt tipogràfic comú i elaboració d'una guia d'estil compartida per tots | _Robert Torres_ | 07-05-2021|
 
 T: Task
 D: Decision
