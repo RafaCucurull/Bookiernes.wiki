@@ -7,8 +7,8 @@ Aquí trobaràs informació relacionada amb el projecte en general. Tot i que l'
 
 ## Daily meetings
 - Daily meeting 26-03-2021: [[Daily Meeting: 1]] 
-- Daily meeting 26-03-2021: [[Daily Meeting: 2]] 
-- Daily meeting 26-03-2021: [[Daily Meeting: 3]] 
+- Daily meeting 06-04-2021: [[Daily Meeting: 2]] 
+- Daily meeting 13-04-2021: [[Daily Meeting: 3]] 
 
 ## Sprint Reviews
 - Sprint 1 Review 27-04-2021: [[Sprint 1 Review]]
