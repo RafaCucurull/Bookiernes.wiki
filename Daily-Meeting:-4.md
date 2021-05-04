@@ -12,6 +12,7 @@
 |---|---|---|---|
 | _P1_ | _Cercador_ | _Xavier Trullols_ | _Dificultats per implementar el cercador_|
 | _P2_ | _Form imatges_ | _Rafa Cucurull_ | _Desconeixement de com serà el formulari per les imatges requerides_|
+| _P3_ | _Estils i formats_ | _Robert Torres_ | _Dificultat en el reaprofitament de codi dels templates per l'heterogeneïtat d'estils en textos i altres elements_|
 
 
 ## Actions
