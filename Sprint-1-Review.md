@@ -23,10 +23,10 @@ Al no anar marcant les issues com a completades quan tocava, sembla que no s'hag
 
 
 ## Burn-up (Velocity) Graph
-*Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
 ![Burn-up](https://i.postimg.cc/PqvxxCpP/burnup.jpg)
 
+Gerard Guerrero: "Tot està anant segons el previst, cap objecció pel que fa a la velocitat en la implementació. Seguim així equip!" 
 ## Client Improvements 
 
 For the conclusions we need to reflect improvement points reflected by our customer. 
