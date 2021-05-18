@@ -24,6 +24,6 @@
 
 | Assistant  | Role  |  
 |---|---|
-| Gerard Guerrero, Xavier Trullols  | Developer  |   
-| Marc Resa, Rafa Cucurull |  Front-End Expert |  
-| Robert Torres |  Scrum Master |  
+| Robert Torres, Rafa Cucurull  | Developer  |   
+| Marc Resa, Gerard Guerrero |  Front-End Expert |  
+| Xavier Trullols |  Scrum Master |  
