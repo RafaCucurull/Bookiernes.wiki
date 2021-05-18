@@ -11,7 +11,7 @@
 | Rebre i respondre una sol·lictud de maquetació |  El dissenyador pot rebre i respondre una sol·licitud de maquetació amb el corresponent llibre maquetat |  Yes |
 | Acceptar o desestimar una maquetació |  El dissenyador pot acceptar o descartar la maquetació rebuda al seu gust |  Yes |
 | Enviar sol·lictud de publicació | L'editor pot enviar una petició de publicació d'un llibre  |   Yes |
-| Rebre i respondre una sol·lictud imatges |  El responsable d'IT pot rebre i respondre una sol·licitud de publicació publicant el corresponent llibre |  Yes |
+| Rebre i respondre una sol·lictud de publicació |  El responsable d'IT pot rebre i respondre una sol·licitud de publicació publicant el corresponent llibre |  Yes |
 
 
 ## Burn-down Graph
