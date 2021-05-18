@@ -1,4 +1,4 @@
-# Sprint 1 Review (18-05-2021)
+# Sprint 2 Review (18-05-2021)
 
 ## Work Scheduled/Performed
 
@@ -25,7 +25,7 @@ Han quedat algunes issues pendents de completar. La raó de no poder-les satisfe
 
 ## Burn-up (Velocity) Graph
 
-![Burn-up](https://i.postimg.cc/nctXg8J3/burn-up.jpg)
+![Burn-up](https://i.postimg.cc/4dx3sZdg/burn-up.jpg)
 
 Marc Resa: "Hem millorat la velocitat de l'anterior sprint, perfecte nois! Tot està anant segons el previst. Seguim així equip!" 
 
