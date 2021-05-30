@@ -4,6 +4,8 @@ Aquí trobaràs informació relacionada amb el projecte en general. Tot i que l'
 
 ## Sprints
 - Informació sobre el primer sprint: [[Sprint 1]]
+- Informació sobre el segon sprint: [[Sprint 2]]
+- Informació sobre el tercer sprint: [[Sprint 3]]
 
 ## Daily meetings
 - Daily meeting 26-03-2021: [[Daily Meeting: 1]] 
