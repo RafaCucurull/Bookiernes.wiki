@@ -14,6 +14,7 @@ Aquí trobaràs informació relacionada amb el projecte en general. Tot i que l'
 - Daily meeting 7-05-2021: [[Daily Meeting: 4]] 
 - Daily meeting 14-05-2021: [[Daily Meeting: 5]] 
 - Daily meeting 25-05-2021: [[Daily Meeting: 6]] 
+- Daily meeting 25-05-2021: [[Daily Meeting: 7]] 
 
 
 
