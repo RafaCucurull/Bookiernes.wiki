@@ -22,10 +22,13 @@ Aquí trobaràs informació relacionada amb el projecte en general. Tot i que l'
 ## Sprint Reviews
 - Sprint 1 Review 27-04-2021: [[Sprint 1 Review]]
 - Sprint 2 Review 18-05-2021: [[Sprint 2 Review]]
+- Sprint 3 Review 14-06-2021: [[Sprint 3 Review]]
 
 ## Sprint Retrospectives
 - Sprint 1 Retrospective 28-04-2021: [[ Sprint 1 Retrospective]]
 - Sprint 2 Retrospective 18-05-2021: [[ Sprint 2 Retrospective]]
+- Sprint 3 Retrospective 14-06-2021: [[ Sprint 3 Retrospective]]
+
 
 
 
