@@ -17,7 +17,7 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 | Team Member  | Overall Task Desription  |  
 |---|---|
 |  Gerard Guerrero | Implement templates  | 
-| Marc Resa  | Implement templatess  | 
+| Marc Resa  | Implement templates  | 
 | Rafa Cucurull  |  Implement models and view |   
 | Robert Torres  | Implement models and view  | 
 | Xavier Trullols  | Implement templates  and Manage project| 
