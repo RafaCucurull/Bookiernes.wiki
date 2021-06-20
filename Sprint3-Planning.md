@@ -1,4 +1,4 @@
-# Sprint2 Planning (25-05-2021)
+# Sprint 3 Planning (25-05-2021)
 
 | Assistant  | Role  |  
 |---|---|
